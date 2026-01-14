@@ -158,7 +158,7 @@ Loans with status: **Charged Off**
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/Bank-Loan-Performance-Analysis.git
+   git clone https://github.com/Shubham-Raj-1503/Bank-Loan-Performance-Analysis.git
    ```
 
 2. **Open Power BI Dashboard**
